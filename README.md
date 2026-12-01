@@ -2,14 +2,18 @@
   <img src="./assets/poster.jpg" alt="ATHARVA" width="100%" />
 </p>
 
-<h2 align="center">Namaste 🙏 I'm Atharva Sandeep Pathak</h2>
+<p align="center">
+  <img src="./assets/headings/hero-title.png" alt="Namaste, I'm Atharva Sandeep Pathak" height="54" />
+</p>
 <p align="center">
   <b>AI Systems Engineer &nbsp;|&nbsp; LLMs, RAG &amp; Agentic AI</b>
 </p>
 
 ---
 
-### 🔗 Know About Me
+<p>
+  <img src="./assets/headings/know-about-me.png" alt="Know About Me" height="34" />
+</p>
 
 <table>
   <tr>
@@ -50,7 +54,9 @@
 
 ---
 
-### 🔗 Featured Projects
+<p>
+  <img src="./assets/headings/featured-projects.png" alt="Featured Projects" height="34" />
+</p>
 
 * **AutoHR — Autonomous Enterprise HR Induction Platform**
   `NVIDIA NIM` · `LLMs` · `RAG` · `LangGraph` · `FastAPI` · `Playwright` · `Microsoft Teams`
@@ -66,7 +72,9 @@
 
 ---
 
-### 🔗 Connect
+<p>
+  <img src="./assets/headings/connect.png" alt="Connect" height="34" />
+</p>
 
 <p align="center">
   <a href="https://github.com/aspathak2705">
@@ -84,7 +92,9 @@
 
 ---
 
-### 🔗 Contribution
+<p>
+  <img src="./assets/headings/contribution.png" alt="Contribution" height="34" />
+</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aspathak2705&theme=github_dark" alt="Atharva's GitHub Activity Graph" width="100%" />
