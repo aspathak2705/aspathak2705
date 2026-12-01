@@ -87,5 +87,5 @@
 ### 🔗 Contribution
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aspathak2705&theme=tokyo-night&hide_border=true" alt="Atharva's GitHub Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aspathak2705&theme=github_dark" alt="Atharva's GitHub Activity Graph" width="100%" />
 </p>
