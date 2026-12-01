@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/headings/hero-title.png" alt="Namaste, I'm Atharva Sandeep Pathak" height="54" />
+  <img src="./assets/headings/title.png" alt="Namaste I'm Atharva Sandeep Pathak" height="44" />
 </p>
 <p align="center">
   <b>AI Systems Engineer &nbsp;|&nbsp; LLMs, RAG &amp; Agentic AI</b>
@@ -12,7 +12,7 @@
 ---
 
 <p>
-  <img src="./assets/headings/know-about-me.png" alt="Know About Me" height="34" />
+  <img src="./assets/headings/about.png" alt="Know About Me" height="28" />
 </p>
 
 <table>
@@ -55,7 +55,7 @@
 ---
 
 <p>
-  <img src="./assets/headings/featured-projects.png" alt="Featured Projects" height="34" />
+  <img src="./assets/headings/projects.png" alt="Featured Projects" height="28" />
 </p>
 
 * **AutoHR — Autonomous Enterprise HR Induction Platform**
@@ -73,7 +73,7 @@
 ---
 
 <p>
-  <img src="./assets/headings/connect.png" alt="Connect" height="34" />
+  <img src="./assets/headings/connect.png" alt="Connect" height="28" />
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@
 ---
 
 <p>
-  <img src="./assets/headings/contribution.png" alt="Contribution" height="34" />
+  <img src="./assets/headings/contribution.png" alt="Contribution" height="28" />
 </p>
 
 <p align="center">
